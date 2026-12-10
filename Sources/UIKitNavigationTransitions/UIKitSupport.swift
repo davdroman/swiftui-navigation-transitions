@@ -241,7 +241,7 @@ extension UINavigationController {
 @available(tvOS, unavailable)
 extension UIGestureRecognizer {
 	@Associated(.retain(.nonatomic))
-	var strongDelegate: any UIGestureRecognizerDelegate? {
+	var strongDelegate: (any UIGestureRecognizerDelegate)? = nil {
 		didSet {
 			delegate = strongDelegate
 		}
