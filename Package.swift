@@ -67,7 +67,7 @@ let package = Package(
 // MARK: Dependencies
 
 package.dependencies = [
-	.package(url: "https://github.com/davdroman/objc-runtime-tools", from: "0.1.0"),
+	.package(url: "https://github.com/davdroman/objc-runtime-tools", from: "0.7.0"),
 	.package(url: "https://github.com/davdroman/swift-once-macro", from: "1.0.0"),
 	.package(url: "https://github.com/pointfreeco/swift-custom-dump", from: "1.0.0"), // dev
 	.package(url: "https://github.com/pointfreeco/swift-issue-reporting", from: "2.0.0"),

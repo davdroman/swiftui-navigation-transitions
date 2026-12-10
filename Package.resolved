@@ -1,13 +1,13 @@
 {
-  "originHash" : "ae448683d8e6ed1216b281e9437fb4a0cddd2f31118b254bd22f23d42494fd6a",
+  "originHash" : "185ac69600469c61abfe38cf364db4992ab1dadaf375e767542aae7e417f45b7",
   "pins" : [
     {
       "identity" : "objc-runtime-tools",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/davdroman/objc-runtime-tools",
       "state" : {
-        "revision" : "2c3831db66cda363c5d102c82e116b657a61d40c",
-        "version" : "0.6.0"
+        "revision" : "910759b51711ac60963f6f1f0bbbec83944e5c5f",
+        "version" : "0.7.0"
       }
     },
     {
